@@ -55,3 +55,11 @@ The lack of open source websites could have an impact on the amount of performan
 I also think that it is concerning to see that most of the information on archaeology that is used by AI is outdated because of these copyright laws and paywalls https://login.proxy.library.carleton.ca/login?qurl=https://doi.org%2f10.1017%2faap.2025.10110
 I think that this is very concerning after realizing that AI summaries are being pushed on every platform Archaeology is not the only science that is limited through paywalls which means that most of the Scientific information summarized by AI could be outdated or possibly incorrect depending on where it is drwaing its sources from.
 This is just another reason as to why guidelines just be put in place when using all digital archaeology tools.
+
+Overview week 10
+
+I wrote this out last noght and then deleted all of it by accident so now I have to write all of it again.
+I think that the article on the use of VR to reconstruct archaeological sites among other things can be very useful. I liked how this weeks readings focused on solutions instead of problems at least that is what it seemed like to me. Having been in Dr Banducci's Roman archaeology class I have already written a short paper and done a VR walkthrough of the site in Gabii about how the town changed over time.http://www.diaspora.illinois.edu/news0910/news0910-1.pdf
+It is interesting to look at video games through an ethical lens of how the consequenses of the choices that you make matter. In my experience video games that consider the consequences of actions are often better than he ones that dont because having my choices matter immersed me in the gaming experience. This definitely something that I will look for in the future. https://intarch.ac.uk/journal/issue55/2/full-text.html
+I really like learning about the alternative measures that one of the articles used at a dig I like the idea of adding in the ways that local children would describe and categorized certain finds. and adding audio data of the surrounding natural noise if very interesting to me as well. all of the mentioned ideas feel fresh to me in a way that seems very fun and playful. I think for me it adds something that reminds me of why I think that archaeology is cool. https://www-tandfonline-com.proxy.library.carleton.ca/doi/full/10.1080/00934690.2025.2504235#d1e548
+
