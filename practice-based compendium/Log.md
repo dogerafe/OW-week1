@@ -119,6 +119,10 @@ I re ran everything and nothing has changed.
 I re ran this again and I still keep getting the same error.
 This error is related to the amount fo text inside of the text files which is beyond my control so I am not able to complete this notebook
 
+Week 10
+
+I thought That it was very interesting to try and create a game based on my experience at the Billings Estate. I always though that large and complex text based games would be very confusing and complicated and that I would need to keep notes to actually advance through the game without being able to see anything. But I have never tried so who knows. It was a lot easier than I thought to create a short experience in this format. for a bit it wasn't working when I tried to add the examples into the code for e to build off of but I figured out that the starting "paragraph" cannot be named a paragraph. It interesting to look at this style of game because its easy to see where this fits in the evolution of video games because it is a very obvious link between books and video games as it is one step above a choose your own adventure book.
+
 
 
 
